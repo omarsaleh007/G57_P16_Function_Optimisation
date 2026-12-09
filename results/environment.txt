@@ -1,0 +1,9 @@
+Python 3.14.11
+Windows 11 (AMD64)
+Processor: Intel64 Family 6 Model 158 Stepping 13, GenuineIntel, CPU count: 6
+RAM: 23.9 GB
+matplotlib 3.11.2
+pandas 3.1.2
+scipy 1.18.1
+numpy 2.5.5
+Budget: d=2: 10000, d=5: 25000, d=10: 50000, d=20: 100000 evaluations
